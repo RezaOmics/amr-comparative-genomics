@@ -1,0 +1,12 @@
+# RezaOmics - Research repository
+# Ignore all untracked files by default.
+# Explicitly allow reviewed files only.
+
+*
+
+# Repository documentation and configuration
+!/.gitignore
+!/README.md
+
+# Additional files must be individually reviewed
+# before being explicitly allowed.
