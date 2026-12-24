@@ -40,10 +40,12 @@ As part of my MSc thesis, I adapted the original workflow
 into a dynamic version, introducing modifications intended
 to improve the existing implementation.
 
-I also conceived the analytical requirements for complementary
-Python scripts and contributed to their development with
-support from laboratory colleagues, academic supervisors,
-and AI-assisted programming tools.
+I defined the analytical objectives and requirements for
+12 Python scripts developed as part of my MSc research.
+
+I contributed to their implementation with support from
+my academic supervisors, laboratory colleagues, and
+AI-assisted programming tools.
 
 ## Project Status
 
@@ -57,7 +59,7 @@ Clinical data, institutional datasets, patient-related
 information, and confidential research materials are
 excluded from this public repository.
 
-### Acknowledgements
+## Acknowledgements
 
 I gratefully acknowledge my academic supervisors and
 laboratory colleagues at the University of Padua for
