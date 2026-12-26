@@ -1,0 +1,4 @@
+barcode	contig_id	gene	coverage_percentage	sequence_identity	input_gene_start	input_gene_stop
+DEMO_01	synthetic_contig_A	DemoGeneA	98	99	10	110
+DEMO_01	synthetic_contig_A	demogenea	98	99	10	110
+DEMO_02	synthetic_contig_B		oops	101	30	10
