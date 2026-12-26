@@ -1,0 +1,4 @@
+contig_key	rank	unique_gene_count	isolate_origin_flag	amr_contig_consensus_origin	amr_contig_confidence	database_agreement	molecule_type	predicted_mobility
+DEMO_01|A	1	2	synthetic	synthetic	high	agree	demo	unknown
+DEMO_02|B	2	1	synthetic	synthetic	high	agree	demo	unknown
+DEMO_03|C	3	1	synthetic	synthetic	low	review	demo	unknown
